@@ -11,7 +11,7 @@ import WaveBackground from './core/wave-background.js';
 
 const state = {
   currentScene: 0,
-  totalScenes: 6,
+  totalScenes: 7,
   overlayOpen: false,
   theme: localStorage.getItem('dev-elite-theme') || 'dark'
 };
@@ -165,25 +165,53 @@ function setupOverlay() {
 
 // ============ SUBJECT RENDERING ============
 
+// Ensino Médio: todos os trimestres disponíveis.
+// Técnico: cada matéria existe em um único trimestre (os demais ficam bloqueados).
 const subjectMap = {
   matematica: { default: 'Matemática' },
   natureza: { default: 'Ciências da Natureza' },
   humanas: { default: 'Ciências Humanas' },
   linguagens: { default: 'Linguagens' },
-  modelagem: { '1': 'Modelagem de Sistemas', '2': 'Programação de Aplicativos', '3': 'Programação de Aplicativos', default: 'Modelagem de Sistemas' },
-  bancoDeDados: { '1': 'Banco de Dados', '2': 'Desenvolvimento de Sistemas', '3': 'Desenvolvimento de Sistemas', default: 'Banco de Dados' },
-  iot: { default: 'IoT' }
+  modelagem: { default: 'Modelagem de Sistemas', trimester: '1', data: 'modelagem' },
+  programacao: { default: 'Programação de Aplicativos', trimester: '2', data: 'programacao' },
+  desenvolvimento: { default: 'Desenvolvimento de Sistemas', trimester: '2', data: 'bancoDeDados' },
+  iot: { default: 'IoT', trimester: '2', data: 'iot' },
+  bancoDeDados: { default: 'Banco de Dados', trimester: '2', data: 'bancoDeDados' },
+  implantacao: { default: 'Implantação de Sistemas', trimester: '3', data: 'implantacao' },
+  testeSistemas: { default: 'Teste de Sistemas', trimester: '3', data: 'testeSistemas' }
 };
 
-function getSubjectTitle(subject, trimester = '1') {
+function getSubjectTitle(subject) {
   const item = subjectMap[subject];
-  if (!item) return subject;
-  if (typeof item === 'string') return item;
-  return item[trimester] || item.default || subject;
+  return item?.default || subject;
+}
+
+function getActivitiesKey(subject) {
+  return subjectMap[subject]?.data || subject;
 }
 
 function renderSubjectContent(subject) {
-  const title = getSubjectTitle(subject, '1');
+  const title = getSubjectTitle(subject);
+  const config = subjectMap[subject];
+  const hasFixedSchedule = Object.prototype.hasOwnProperty.call(config || {}, 'trimester');
+  const fixedTrimester = config?.trimester;
+  const initialTrimester = fixedTrimester || '1';
+
+  const trimesterButtons = ['1', '2', '3'].map(t => {
+    const isLocked = hasFixedSchedule && t !== fixedTrimester;
+    const isActive = !isLocked && t === initialTrimester;
+    const classes = ['trimester-btn', isActive ? 'active' : '', isLocked ? 'locked' : ''].filter(Boolean).join(' ');
+    const tooltip = isLocked
+      ? ` data-tooltip="${fixedTrimester ? `Disponível apenas no ${fixedTrimester}º trimestre` : 'Sem atividades disponíveis'}"`
+      : '';
+    const lockIcon = isLocked ? `
+        <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+        </svg>` : '';
+    return `<button class="${classes}" data-trimester="${t}"${tooltip}>${t}º${lockIcon}</button>`;
+  }).join('');
+
   return `
     <div class="subject-page">
       <div class="page-header">
@@ -193,22 +221,19 @@ function renderSubjectContent(subject) {
         <div class="trimester-selector">
           <span class="selector-label">TRIMESTRE</span>
           <div class="selector-buttons">
-            <button class="trimester-btn active" data-trimester="1">1º</button>
-            <button class="trimester-btn" data-trimester="2" data-trimester="2">2º</button>
-            <button class="trimester-btn " data-trimester="3" data-trimester="3">3º</button>
-
+            ${trimesterButtons}
           </div>
         </div>
       </div>
       <div class="activities-grid" id="activities-grid">
-        ${renderActivities(subject, '1')}
+        ${renderActivities(subject, initialTrimester)}
       </div>
     </div>
   `;
 }
 
 function renderActivities(subject, trimester) {
-  const activities = getActivities(subject, trimester);
+  const activities = getActivities(getActivitiesKey(subject), trimester);
 
   if (!activities || activities.length === 0) {
     return `
@@ -263,7 +288,7 @@ function setupTrimesterButtons(subject, container) {
       btn.classList.add('active');
       const heading = container.querySelector('.page-heading');
       if (heading) {
-        heading.textContent = getSubjectTitle(subject, btn.dataset.trimester);
+        heading.textContent = getSubjectTitle(subject);
       }
       const grid = container.querySelector('#activities-grid');
       if (grid) {

@@ -574,6 +574,48 @@ const activitiesData = {
         }
       }
     ]
+  },
+  implantacao: {
+    '1': [],
+    '2': [],
+    '3': [
+      {
+        subject: 'Implantação de Sistemas',
+        description: 'Nesta atividade, planejei e documentei as etapas de implantação de um sistema, desde a preparação do ambiente e a configuração dos servidores até a migração de dados, os testes de validação e a publicação final. O objetivo foi compreender como levar uma aplicação do desenvolvimento à produção de forma organizada, segura e monitorável.',
+        habilidades: ['Planejamento da implantação', 'Configuração de ambiente', 'Testes de validação', 'Documentação técnica'],
+        preview: {
+          text: 'Implantação de Sistemas',
+          image: null,
+          link: null
+        }
+      }
+    ]
+  },
+  testeSistemas: {
+    '1': [],
+    '2': [],
+    '3': [
+      {
+        subject: 'Hackaton - Entrega 1',
+        description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton1',
+          image: 'imagens/tecnico/entrega1 hackaton.png',
+          link: 'https://www.canva.com/design/DAHaFtHBtdw/PXsa_YTv4riQJ_RO2gn1-g/edit'
+        }
+      },
+      {
+        subject: 'Hackaton - Entrega 2',
+        description: 'Nesta atividade, desenvolvemos uma proposta de programa de televisão sobre tecnologia e inovação voltado aos jovens. Criamos uma apresentação com ideias de conteúdos, como games, celulares, aplicativos e inteligência artificial, além de formas de conseguir patrocínio de empresas. Aprendi sobre inovação, trabalho em equipe e como conectar os interesses dos jovens com oportunidades de tecnologia. ',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton2',
+          image: 'imagens/tecnico/entrega2 hackaton.png',
+          link: 'https://canva.link/3w5irhydxs0igbe'
+        }
+      }
+    ]
   }
 };
 

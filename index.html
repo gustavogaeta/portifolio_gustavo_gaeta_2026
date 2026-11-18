@@ -36,10 +36,11 @@
     <div class="fnav__indicator"></div>
     <button class="fnav__dot active" data-scene="0" aria-label="About"><span>About</span></button>
     <button class="fnav__dot" data-scene="1" aria-label="Skills"><span>Skills</span></button>
-    <button class="fnav__dot" data-scene="2" aria-label="Explore"><span>Explore</span></button>
-    <button class="fnav__dot" data-scene="3" aria-label="Portfolio"><span>Portfolio</span></button>
-    <button class="fnav__dot" data-scene="4" aria-label="Currículo"><span>Currículo</span></button>
-    <button class="fnav__dot" data-scene="5" aria-label="Contact"><span>Contact</span></button>
+    <button class="fnav__dot" data-scene="2" aria-label="Ensino Médio"><span>Ensino Médio</span></button>
+    <button class="fnav__dot" data-scene="3" aria-label="Técnico"><span>Técnico</span></button>
+    <button class="fnav__dot" data-scene="4" aria-label="Portfolio"><span>Portfolio</span></button>
+    <button class="fnav__dot" data-scene="5" aria-label="Currículo"><span>Currículo</span></button>
+    <button class="fnav__dot" data-scene="6" aria-label="Contact"><span>Contact</span></button>
   </nav>
 
   <!-- Top bar — minimal -->
@@ -73,7 +74,7 @@
             <p>Sou o Gustavo Gaeta, atualmente sou estudante do Ensino Médio Técnico em ADS no SESI SENAI. Tenho interesse em Lógica, Inteligência Artificial e Desenvolvimento de Sistemas, e pretendo seguir carreira na área de tecnologia. Além disso, trabalho como Suporte na Projuris.</p>
           </div>
           <div class="hero__actions">
-            <a href="#scene-5" class="btn-primary">Connect</a>
+            <a href="#scene-6" class="btn-primary">Connect</a>
             <div class="hero__socials">
               <a href="https://github.com/gustavogaeta" target="_blank" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
@@ -159,10 +160,10 @@
       </div>
     </section>
 
-    <!-- SCENE 2: EXPLORE (BENTO DYNAMIC) -->
+    <!-- SCENE 2: ENSINO MÉDIO (BENTO DYNAMIC) -->
     <section class="scene scene--explore" id="scene-2">
       <div class="container">
-        <div class="scene__label">EXPLORE</div>
+        <div class="scene__label">ENSINO MÉDIO</div>
         <div class="bento-grid">
           <div class="bento-tile bento-tile--col-3" data-subject="matematica">
             <div class="bento-tile__emoji">
@@ -214,7 +215,16 @@
               <p class="bento-tile__desc">História, Geografia e Filosofia.</p>
             </div>
           </div>
-          <div class="bento-tile bento-tile--col-4" data-subject="modelagem">
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: TÉCNICO (BENTO DYNAMIC) -->
+    <section class="scene scene--explore" id="scene-3">
+      <div class="container">
+        <div class="scene__label">TÉCNICO</div>
+        <div class="bento-grid">
+          <div class="bento-tile bento-tile--col-3" data-subject="modelagem">
             <div class="bento-tile__emoji">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
                 <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
@@ -224,11 +234,39 @@
             </div>
             <div class="bento-tile__info">
               <span class="bento-tile__meta">ARCH</span>
-              <h3 class="bento-tile__title">Modelagem de Sistemas / Programação de Aplicativos</h3>
+              <h3 class="bento-tile__title">Modelagem de Sistemas</h3>
               <p class="bento-tile__desc">Diagramas UML e Arquitetura de Sistemas.</p>
             </div>
           </div>
-          <div class="bento-tile bento-tile--col-4" data-subject="bancoDeDados">
+          <div class="bento-tile bento-tile--col-3" data-subject="programacao">
+            <div class="bento-tile__emoji">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
+                <path d="m8 17-5-5 5-5"></path>
+                <path d="m16 7 5 5-5 5"></path>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+            <div class="bento-tile__info">
+              <span class="bento-tile__meta">CODE</span>
+              <h3 class="bento-tile__title">Programação de Aplicativos</h3>
+              <p class="bento-tile__desc">Lógica, POO e desenvolvimento web.</p>
+            </div>
+          </div>
+          <div class="bento-tile bento-tile--col-3" data-subject="desenvolvimento">
+            <div class="bento-tile__emoji">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
+                <path d="M12 2 2 7l10 5 10-5-10-5z"></path>
+                <path d="m2 17 10 5 10-5"></path>
+                <path d="m2 12 10 5 10-5"></path>
+              </svg>
+            </div>
+            <div class="bento-tile__info">
+              <span class="bento-tile__meta">DEV</span>
+              <h3 class="bento-tile__title">Desenvolvimento de Sistemas</h3>
+              <p class="bento-tile__desc">Construção e evolução de aplicações.</p>
+            </div>
+          </div>
+          <div class="bento-tile bento-tile--col-3" data-subject="bancoDeDados">
             <div class="bento-tile__emoji">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
                 <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
@@ -238,7 +276,7 @@
             </div>
             <div class="bento-tile__info">
               <span class="bento-tile__meta">DATA</span>
-              <h3 class="bento-tile__title">Banco de Dados / Desenvolvimento de Sistemas</h3>
+              <h3 class="bento-tile__title">Banco de Dados</h3>
               <p class="bento-tile__desc">SQL, NoSQL e Arquitetura Relacional.</p>
             </div>
           </div>
@@ -257,12 +295,39 @@
               <p class="bento-tile__desc">Internet das Coisas e Computação em Nuvem.</p>
             </div>
           </div>
+          <div class="bento-tile bento-tile--col-4" data-subject="implantacao">
+            <div class="bento-tile__emoji">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
+                <path d="M12 15V3"></path>
+                <path d="m7 8 5-5 5 5"></path>
+                <path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+              </svg>
+            </div>
+            <div class="bento-tile__info">
+              <span class="bento-tile__meta">DEPLOY</span>
+              <h3 class="bento-tile__title">Implantação de Sistemas</h3>
+              <p class="bento-tile__desc">Publicação, configuração e validação em produção.</p>
+            </div>
+          </div>
+          <div class="bento-tile bento-tile--col-4" data-subject="testeSistemas">
+            <div class="bento-tile__emoji">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24">
+                <path d="m9 11 3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <div class="bento-tile__info">
+              <span class="bento-tile__meta">QA</span>
+              <h3 class="bento-tile__title">Teste de Sistemas</h3>
+              <p class="bento-tile__desc">Casos de teste, validação e garantia de qualidade.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SCENE 3: PORTFOLIO (STRUCTURED) -->
-    <section class="scene scene--portfolios" id="scene-3">
+    <!-- SCENE 4: PORTFOLIO (STRUCTURED) -->
+    <section class="scene scene--portfolios" id="scene-4">
       <div class="container portfolio-layout">
         <div class="scene__label">PORTFOLIO</div>
         <div class="portfolio-grid">
@@ -289,8 +354,8 @@
       </div>
     </section>
 
-    <!-- SCENE 4: CURRÍCULO (TIMELINE) -->
-    <section class="scene scene--resume" id="scene-4">
+    <!-- SCENE 5: CURRÍCULO (TIMELINE) -->
+    <section class="scene scene--resume" id="scene-5">
       <div class="container resume-grid">
         <div class="scene__label">CURRÍCULO</div>
         <div class="resume-content">
@@ -310,8 +375,8 @@
       </div>
     </section>
 
-    <!-- SCENE 5: CONTACT (POLISHED) -->
-    <section class="scene scene--contact" id="scene-5">
+    <!-- SCENE 6: CONTACT (POLISHED) -->
+    <section class="scene scene--contact" id="scene-6">
       <div class="container contact-layout">
         <div class="contact-header">
           <span class="contact__badge">LET'S CONNECT</span>
