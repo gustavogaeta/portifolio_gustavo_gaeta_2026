@@ -194,16 +194,9 @@ function renderSubjectContent(subject) {
           <span class="selector-label">TRIMESTRE</span>
           <div class="selector-buttons">
             <button class="trimester-btn active" data-trimester="1">1º</button>
-            <button class="trimester-btn" data-trimester="2" data-tooltip="Ainda não é o 2º trimestre">
-              2º
-            </button>
-            <button class="trimester-btn locked" data-trimester="3" data-tooltip="Ainda não é o 3º trimestre">
-              3º
-              <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-              </svg>
-            </button>
+            <button class="trimester-btn" data-trimester="2" data-trimester="2">2º</button>
+            <button class="trimester-btn " data-trimester="3" data-trimester="3">3º</button>
+
           </div>
         </div>
       </div>

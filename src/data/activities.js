@@ -41,35 +41,16 @@ const activitiesData = {
     ],
     '3': [
       {
-        subject: 'Cálculo Diferencial',
-        description: 'Introdução ao conceito de derivada e suas aplicações.',
-        habilidades: ['Derivadas', 'Limites', 'Taxas de Variação'],
+        subject: 'Ciclo Trigonométrico',
+        description: 'Considero que a atividade foi uma forma interessante e divertida de aprender sobre o ciclo trigonométrico. O jogo tornou o conteúdo mais dinâmico, facilitando a compreensão e incentivando a participação e o raciocínio dos jogadores. Na minha opinião, foi uma boa maneira de revisar o conteúdo de forma diferente, tornando o aprendizado mais leve e interativo.',
+        habilidades: ['C2 -Reconhecer e utilizar a linguagem algébrica e suas representações como a linguagem das ciências, necessária para expressar a relação entre grandezas e criar modelos descritivos permitindo conexões da matemática, com em fenômenos, sistemas naturais e tecnológicos.', 'H 5- Ler e interpretar diferentes linguagens e representações envolvendo variações de grandezas', 'H 16- Compreender e construir modelos que correspondem a fenômenos periódicos.'],
         preview: {
           text: 'Otimização de funções',
-          image: null,
-          link: null
+          image: 'imagens/matematica/ciclo.png',
+          link: 'https://canva.link/ag7rqy0c4koghyh'
         }
       },
-      {
-        subject: 'Cálculo Integral',
-        description: 'Conceitos de integral e suas aplicações em física e engenharia.',
-        habilidades: ['Integrais', 'Áreas', 'Volumes'],
-        preview: {
-          text: 'Cálculo de áreas sob curvas',
-          image: null,
-          link: null
-        }
-      },
-      {
-        subject: 'Probabilidade',
-        description: 'Cálculo de probabilidades e distribuições.',
-        habilidades: ['Probabilidade', 'Distribuições', 'Combinatória'],
-        preview: {
-          text: 'Análise de eventos aleatórios',
-          image: null,
-          link: null
-        }
-      }
+      
     ]
   },
   natureza: {
@@ -147,33 +128,33 @@ const activitiesData = {
     ],
     '3': [
       {
-        subject: 'Ecologia',
-        description: 'Relações entre organismos e ambiente.',
-        habilidades: ['Ecossistemas', 'Cadeias Alimentares', 'Biodiversidade'],
+        subject: 'Eutrofização e Ciclos Biogeoquímicos',
+        description: 'Neste estudo de caso, exploramos o fenômeno da eutrofização, focando no excesso de nitrogênio e fósforo causado pelo descarte inadequado de esgoto na água. Considero o resultado da atividade muito positivo, pois trabalhar em conjunto com meus colegas permitiu dividir bem as etapas de pesquisa e organizar as ideias de forma visual e clara. Como maior aprendizado, pude perceber na prática como pequenas alterações químicas são capazes de desencadear um grave desequilíbrio ecológico em cadeia.',
+        habilidades: ['C1 - Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo.', 'H4 - Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito relacionado às Ciências da Natureza.', 'C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica.', 'H11 - Empregar procedimentos e práticas de observação, levantamento de hipótese, experimentação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza.', 'C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos.', 'H24 - Descrever as propriedades físicas, químicas e/ou biológicas dos materiais relacionando-os às finalidades as quais que se destinam.'],
         preview: {
-          text: 'Análise de ecossistemas',
-          image: null,
-          link: null
+          text: 'Eutrofização e Ciclos Biogeoquímicos',
+          image: 'imagens/natureza/ciclos biogeo.png',
+          link: 'https://docs.google.com/presentation/d/1EYimTP18_bhc_JxAPTwGmlwCUuRzEAw8WCB2wkGB5j4/edit?slide=id.p1#slide=id.p1'
         }
       },
       {
-        subject: 'Física Moderna',
-        description: 'Relatividade e física quântica básica.',
-        habilidades: ['Relatividade', 'Quântica', 'Partículas'],
+        subject: 'Magnetismo no Mundo Real',
+        description: 'Neste infográfico sobre detectores de metais e o magnetismo aplicado à segurança, explorei o funcionamento desses dispositivos desde os princípios físicos do campo magnético e o uso combinado de ímãs e corrente elétrica até as contribuições históricas do cientista Hans Christian Ørsted. Considero o resultado da atividade bastante satisfatório, pois transformar conceitos de eletromagnetismo em um material visual, com esquemas ilustrativos das bobinas emissora e receptora, ajudou a tornar o conteúdo muito mais didático e acessível. Como principal aprendizado, pude compreender como descobertas científicas do século XIX estão diretamente presentes em tecnologias essenciais do nosso cotidiano, como a segurança em aeroportos e eventos.',
+        habilidades:['C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo.', 'H26 - Utilizar manuais para conhecer os processos de instalação e operação de diferentes equipamentos.', 'H27 - Executar testes de controle para a comparação de serviços, materiais e produtos, utilizando parâmetros como custo e eficiência, empregabilidade, efeito colateral, riscos e benefícios.', 'H28 - Reconhecer e utilizar nomenclatura e códigos científicos e tecnológicos para caracterizar materiais, substâncias e processos.'],
         preview: {
-          text: 'Conceitos de física moderna',
-          image: null,
-          link: null
+          text: 'magnetismo',
+          image: 'imagens/natureza/magnetismo.png',
+          link: 'https://www.canva.com/design/DAHYc_D-4mE/KzB3ag7R-TtbvzJluIUViw/edit'
         }
       },
       {
-        subject: 'Bioquímica',
-        description: 'Processos químicos nos organismos vivos.',
-        habilidades: ['Metabolismo', 'Enzimas', 'Vias Metabólicas'],
+        subject: 'Destilação Alecrim',
+        description: 'Nesta atividade, pesquisei sobre os óleos essenciais, conhecendo sua composição química, propriedades e aplicações. Também participei de uma experiência prática de destilação do alecrim, na qual pude entender melhor como funciona o processo de extração e como a Química Orgânica está presente no nosso dia a dia.',
+        habilidades: ['C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo.', 'H12 - Relacionar informações para construir modelos em Ciência e Tecnologia.', 'H24 - Descrever propriedades físicas, químicas e/ou biológicas dos materiais, relacionando-as às suas finalidades.', 'H25 - Identificar matérias-primas e etapas de transformação, descrevendo processos físicos, químicos e/ou biológicos.'],
         preview: {
-          text: 'Análise de processos bioquímicos',
-          image: null,
-          link: null
+          text: 'destilação',
+          image: 'imagens/natureza/destilacao.png',
+          link: 'https://docs.google.com/document/d/1InA4mbcKsOW6oAdlfVkNrskQqyrbdwW5XDNL3oDHzNU/edit?tab=t.0'
         }
       }
     ]
@@ -262,23 +243,23 @@ const activitiesData = {
     ],
     '3': [
       {
-        subject: 'História Contemporânea',
-        description: 'Séculos XIX e XX e suas revoluções.',
-        habilidades: ['Revolução Industrial', 'Guerras Mundiais', 'Guerra Fria'],
+        subject: ' O Brasil dos Anos 1950',
+        description: 'Nesta atividade, assisti a um vídeo sobre a história da construção de Brasília e imaginei, junto com meu grupo, como seria uma nova capital para o Brasil. Criamos o planejamento da cidade, incluindo sua localização, organização e principais construções. Também explicamos nossas ideias e como elas poderiam contribuir para o desenvolvimento do país.',
+        habilidades: ['H36 - Propor interpretações e soluções para problemas identificados no contexto social brasileiro.', 'H39 - Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira.', 'H40 - Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade.'],
         preview: {
-          text: 'Análise histórica contemporânea',
-          image: null,
-          link: null
+          text: 'o brasil 1950',
+          image: 'imagens/humanas/o brasil 1950.png',
+          link: 'https://docs.google.com/presentation/d/1Ml5qSVpWbbcm_E0cS8B1GlnXF-Y8GC3SpzkaNhAfsa4/edit?slide=id.p1#slide=id.p1'
         }
       },
       {
-        subject: 'Geografia Econômica',
-        description: 'Atividades econômicas e globalização.',
-        habilidades: ['Indústria', 'Comércio', 'Globalização'],
+        subject: 'Galeria de Fotos - Era Vargas',
+        description: 'Nesta atividade, criei uma galeria virtual com cinco imagens sobre a vida e o governo de Getúlio Vargas. Cada foto apresenta um momento importante da sua trajetória política, desde sua chegada ao poder até seu retorno à Presidência e o fim de seu governo. Com isso, aprendi mais sobre as mudanças e os acontecimentos que marcaram a Era Vargas no Brasil.',
+        habilidades: ['Não Possui'],
         preview: {
-          text: 'Análise econômica global',
-          image: null,
-          link: null
+          text: 'Galeria de Fotos - Era Vargas',  
+          image: 'imagens/humanas/vargas.png',
+          link: 'https://docs.google.com/document/d/1GJgAJKfPBrenW4L7BW2JjAdvYL-67I8qY5uJg2OO5cw/edit?usp=sharing'
         }
       },
       {
@@ -351,35 +332,26 @@ const activitiesData = {
     ],
     '3': [
       {
-        subject: 'Produção Textual',
-        description: 'Escrita de textos argumentativos e dissertativos.',
-        habilidades: ['Argumentação', 'Coesão', 'Coerência'],
+        subject: 'Redação',
+        description: 'Nesta atividade de produção textual realizada na plataforma Imagine, desenvolvi redações seguindo rigorosamente uma estrutura estabelecida, com foco no aprimoramento da escrita formal e na adequação a diferentes propósitos comunicativos. Considero o resultado da prática muito positivo, pois o exercício constante e o retorno da plataforma ajudaram a identificar pontos de melhoria na argumentação, na coesão e no domínio da norma culta. Como maior aprendizado, pude consolidar a capacidade de estruturar ideias de forma clara e objetiva, uma habilidade essencial tanto para o sucesso acadêmico quanto para a comunicação eficaz no mundo do trabalho.',
+        habilidades: ['C4 - Produzir textos orais e escritos, utilizando-os como meio de acesso e permanência no mundo do trabalho, respondendo aos diferentes propósitos da comunicação.', 'H22 - Produzir textos técnicos de acordo com uma estrutura estabelecida.'],
         preview: {
-          text: 'Produção de textos',
-          image: null,
+          text: 'Redação',
+          image: 'imagens/linguagens/redacao.png',
           link: null
         }
       },
       {
-        subject: 'Literatura Portuguesa',
-        description: 'Autores e obras da literatura portuguesa.',
-        habilidades: ['Camões', 'Fernando Pessoa', 'Contemporâneo'],
+        subject: 'Narrativas - Secos e Molhados',
+        description: 'Nesta atividade de criação de narrativas em hiperlinks sobre a banda Secos & Molhados, desenvolvi um site interativo explorando a trajetória, a estética marcante e o impacto cultural do grupo na música brasileira, articulando diferentes linguagens artísticas e práticas sociais . Considero o resultado da atividade bastante enriquecedor, pois unir pesquisa histórico-cultural com a construção digital permitiu apresentar a identidade irreverente e performática da banda de forma dinâmica e envolvente. Como maior aprendizado, pude compreender como as manifestações artísticas funcionam como expressão de identidade e resistência, além de aprimorar minhas habilidades na organização de conteúdos não lineares no meio digital.',
+        habilidades: ['C3 - Articular aspectos das identidades em textos e manifestações artísticas e culturais, considerando as práticas sociais e as linguagens utilizadas.', 'H15 - Produzir trabalhos individuais e coletivos, explorando materiais e técnicas ligados ao universo das composições artísticas e de práticas corporais.'],
         preview: {
           text: 'Análise literária portuguesa',
-          image: null,
-          link: null
+          image: 'imagens/linguagens/secos e molhados.png',
+          link: 'https://web-narrativa-alpha.vercel.app/'
         }
       },
-      {
-        subject: 'Cultura e Sociedade',
-        description: 'Relação entre cultura, arte e sociedade.',
-        habilidades: ['Cultura', 'Sociedade', 'Identidade'],
-        preview: {
-          text: 'Análise cultural',
-          image: null,
-          link: null
-        }
-      }
+      
     ]
   },
   modelagem: {
