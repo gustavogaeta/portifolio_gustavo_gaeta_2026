@@ -90,15 +90,7 @@ const activitiesData = {
       {
         subject: 'Mural Interativo',
         description: 'Nesta atividade, fiquei responsável pela impressão e descrição das imagens utilizadas no trabalho. Selecionei e imprimi fotografias que representam diferentes aspectos relacionados ao tema, como a coleta seletiva, o descarte inadequado de resíduos, a poluição dos rios, o combate ao mosquito da dengue e o tratamento de água e esgoto. Além disso, elaborei descrições para cada imagem, explicando sua importância e sua relação com o conteúdo apresentado. ',
-        habilidades: [
-  'C2 – Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica.',
-  'H11 – Empregar procedimentos e práticas de observação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza.',
-  'C3 – Determinar os impactos das ações humanas nos ambientes, identificando suas causas e propondo soluções para a sua redução.',
-  'H15 – Comparar propostas de intervenção ambiental aplicando conhecimentos científicos e tecnológicos, observando os riscos e benefícios de sua implementação.',
-  'H18 – Identificar situações de risco ambiental na cidade onde reside.',
-  'C4 – Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais.',
-  'H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva.'
-],
+        habilidades: ['C2 – Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica.','H11 – Empregar procedimentos e práticas de observação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza.','C3 – Determinar os impactos das ações humanas nos ambientes, identificando suas causas e propondo soluções para a sua redução.','H15 – Comparar propostas de intervenção ambiental aplicando conhecimentos científicos e tecnológicos, observando os riscos e benefícios de sua implementação.','H18 – Identificar situações de risco ambiental na cidade onde reside.','C4 – Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais.','H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva.'],
         preview: {
           text: 'Mural',
           image: 'imagens/natureza/mural.png',
@@ -437,27 +429,38 @@ const activitiesData = {
     ],
     '2': [
       {
-        subject: 'POO',
-        description: 'Programação Orientada a Objetos.',
-        habilidades: ['Classes', 'Herança', 'Polimorfismo'],
+        subject: 'Desafio BP',
+        description: 'Desenvolvimento de Aplicação Web Nesta atividade, foi desenvolvido um sistema web utilizando conhecimentos de programação e desenvolvimento de sistemas. O projeto envolve a criação de uma interface interativa, organização das informações e aplicação de recursos de programação para tornar o sistema funcional e fácil de utilizar. A atividade contribuiu para colocar em prática conceitos de desenvolvimento web, lógica de programação e estruturação de aplicações.',
+        habilidades: ['H1- Reconhecer requisitos de qualidade, integridade, usabilidade e segurança da informação', 'H4- Selecionar Linguagem programação de acordo com os requisitos ', 'H6- Aplicar linguagem de programação por meio de apis, bibliotecas, frameworks na construção de rotinas de software'],
         preview: {
-          text: 'Conceitos de POO',
-          image: null,
-          link: null
+          text: 'Desenvolvimento de Aplicação Web',
+          image: 'imagens/modelagem/bp.png',
+          link: 'https://rinhasenai2026-ngji.onrender.com/'
+        }
+      },    
+    ],
+    '3': [
+      {
+        subject: 'Hackaton - Entrega 1',
+        description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton1',
+          image: 'imagens/tecnico/entrega1 hackaton.png',
+          link: 'https://www.canva.com/design/DAHaFtHBtdw/PXsa_YTv4riQJ_RO2gn1-g/edit'
         }
       },
       {
-        subject: 'Desenvolvimento Web',
-        description: 'HTML, CSS e JavaScript.',
-        habilidades: ['Frontend', 'Backend', 'Fullstack'],
+        subject: 'Hackaton - Entrega 2',
+        description: 'Nesta atividade, desenvolvemos uma proposta de programa de televisão sobre tecnologia e inovação voltado aos jovens. Criamos uma apresentação com ideias de conteúdos, como games, celulares, aplicativos e inteligência artificial, além de formas de conseguir patrocínio de empresas. Aprendi sobre inovação, trabalho em equipe e como conectar os interesses dos jovens com oportunidades de tecnologia. ',
+        habilidades: [],
         preview: {
-          text: 'Desenvolvimento web',
-          image: null,
-          link: null
+          text: 'Hackaton2',
+          image: 'imagens/tecnico/entrega2 hackaton.png',
+          link: 'https://canva.link/3w5irhydxs0igbe'
         }
-      },
-    ],
-    '3': []
+      }
+    ]
   },
   bancoDeDados: {
     '1': [],
@@ -475,33 +478,23 @@ const activitiesData = {
     ],
     '3': [
       {
-        subject: 'Design Avançado',
-        description: 'Design de bancos de dados complexos.',
-        habilidades: ['Particionamento', 'Replicação', 'Sharding'],
+        subject: 'Hackaton - Entrega 1',
+        description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
+        habilidades: [],
         preview: {
-          text: 'Arquitetura de dados',
-          image: null,
-          link: null
+          text: 'Hackaton1',
+          image: 'imagens/tecnico/entrega1 hackaton.png',
+          link: 'https://www.canva.com/design/DAHaFtHBtdw/PXsa_YTv4riQJ_RO2gn1-g/edit'
         }
       },
       {
-        subject: 'NoSQL',
-        description: 'Bancos de dados não relacionais.',
-        habilidades: ['MongoDB', 'Redis', 'Cassandra'],
+        subject: 'Hackaton - Entrega 2',
+        description: 'Nesta atividade, desenvolvemos uma proposta de programa de televisão sobre tecnologia e inovação voltado aos jovens. Criamos uma apresentação com ideias de conteúdos, como games, celulares, aplicativos e inteligência artificial, além de formas de conseguir patrocínio de empresas. Aprendi sobre inovação, trabalho em equipe e como conectar os interesses dos jovens com oportunidades de tecnologia. ',
+        habilidades: [],
         preview: {
-          text: 'Modelagem NoSQL',
-          image: null,
-          link: null
-        }
-      },
-      {
-        subject: 'Segurança de Dados',
-        description: 'Proteção e controle de acesso.',
-        habilidades: ['GRANT', 'REVOKE', 'ROLES'],
-        preview: {
-          text: 'Controle de acesso',
-          image: null,
-          link: null
+          text: 'Hackaton2',
+          image: 'imagens/tecnico/entrega2 hackaton.png',
+          link: 'https://canva.link/3w5irhydxs0igbe'
         }
       }
     ]
@@ -580,13 +573,23 @@ const activitiesData = {
     '2': [],
     '3': [
       {
-        subject: 'Implantação de Sistemas',
-        description: 'Nesta atividade, planejei e documentei as etapas de implantação de um sistema, desde a preparação do ambiente e a configuração dos servidores até a migração de dados, os testes de validação e a publicação final. O objetivo foi compreender como levar uma aplicação do desenvolvimento à produção de forma organizada, segura e monitorável.',
-        habilidades: ['Planejamento da implantação', 'Configuração de ambiente', 'Testes de validação', 'Documentação técnica'],
+        subject: 'Hackaton - Entrega 1',
+        description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
+        habilidades: [],
         preview: {
-          text: 'Implantação de Sistemas',
-          image: null,
-          link: null
+          text: 'Hackaton1',
+          image: 'imagens/tecnico/entrega1 hackaton.png',
+          link: 'https://www.canva.com/design/DAHaFtHBtdw/PXsa_YTv4riQJ_RO2gn1-g/edit'
+        }
+      },
+      {
+        subject: 'Hackaton - Entrega 2',
+        description: 'Nesta atividade, desenvolvemos uma proposta de programa de televisão sobre tecnologia e inovação voltado aos jovens. Criamos uma apresentação com ideias de conteúdos, como games, celulares, aplicativos e inteligência artificial, além de formas de conseguir patrocínio de empresas. Aprendi sobre inovação, trabalho em equipe e como conectar os interesses dos jovens com oportunidades de tecnologia. ',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton2',
+          image: 'imagens/tecnico/entrega2 hackaton.png',
+          link: 'https://canva.link/3w5irhydxs0igbe'
         }
       }
     ]

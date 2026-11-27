@@ -166,15 +166,15 @@ function setupOverlay() {
 // ============ SUBJECT RENDERING ============
 
 // Ensino Médio: todos os trimestres disponíveis.
-// Técnico: cada matéria existe em um único trimestre (os demais ficam bloqueados).
+// Técnico: matérias com `trimester` têm trimestres fixos; `unlockedTrimesters` libera trimestres extras.
 const subjectMap = {
   matematica: { default: 'Matemática' },
   natureza: { default: 'Ciências da Natureza' },
   humanas: { default: 'Ciências Humanas' },
   linguagens: { default: 'Linguagens' },
   modelagem: { default: 'Modelagem de Sistemas', trimester: '1', data: 'modelagem' },
-  programacao: { default: 'Programação de Aplicativos', trimester: '2', data: 'programacao' },
-  desenvolvimento: { default: 'Desenvolvimento de Sistemas', trimester: '2', data: 'bancoDeDados' },
+  programacao: { default: 'Programação de Aplicativos', trimester: '2', unlockedTrimesters: ['2', '3'], data: 'programacao' },
+  desenvolvimento: { default: 'Desenvolvimento de Sistemas', trimester: '2', unlockedTrimesters: ['2', '3'], data: 'bancoDeDados' },
   iot: { default: 'IoT', trimester: '2', data: 'iot' },
   bancoDeDados: { default: 'Banco de Dados', trimester: '2', data: 'bancoDeDados' },
   implantacao: { default: 'Implantação de Sistemas', trimester: '3', data: 'implantacao' },
@@ -195,14 +195,16 @@ function renderSubjectContent(subject) {
   const config = subjectMap[subject];
   const hasFixedSchedule = Object.prototype.hasOwnProperty.call(config || {}, 'trimester');
   const fixedTrimester = config?.trimester;
+  const availableTrimesters = config?.unlockedTrimesters || (hasFixedSchedule ? [fixedTrimester] : ['1', '2', '3']);
   const initialTrimester = fixedTrimester || '1';
 
   const trimesterButtons = ['1', '2', '3'].map(t => {
-    const isLocked = hasFixedSchedule && t !== fixedTrimester;
+    const isLocked = !availableTrimesters.includes(t);
     const isActive = !isLocked && t === initialTrimester;
     const classes = ['trimester-btn', isActive ? 'active' : '', isLocked ? 'locked' : ''].filter(Boolean).join(' ');
+    const availableLabel = availableTrimesters.map(x => `${x}º`).join(' e ');
     const tooltip = isLocked
-      ? ` data-tooltip="${fixedTrimester ? `Disponível apenas no ${fixedTrimester}º trimestre` : 'Sem atividades disponíveis'}"`
+      ? ` data-tooltip="${hasFixedSchedule ? (availableTrimesters.length > 1 ? `Disponível apenas nos trimestres ${availableLabel}` : `Disponível apenas no ${availableLabel} trimestre`) : 'Sem atividades disponíveis'}"`
       : '';
     const lockIcon = isLocked ? `
         <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12">
