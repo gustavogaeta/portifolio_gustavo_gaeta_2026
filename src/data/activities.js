@@ -255,13 +255,13 @@ const activitiesData = {
         }
       },
       {
-        subject: 'Sociologia',
-        description: 'Estrutura social e dinâmicas de grupo.',
-        habilidades: ['Estrutura Social', 'Cultura', 'Instituições'],
+        subject: 'Recuperação do PASSE - Guerra Fria',
+        description: 'Nesta atividade, realizamos uma pesquisa sobre a Guerra Fria, analisando os conflitos, as disputas ideológicas e as relações políticas entre os Estados Unidos e a União Soviética. Desenvolvemos uma apresentação no Canva abordando temas como corrida armamentista, ditaduras, disputas esportivas e conflitos internacionais. Aprendi a analisar fontes históricas, comparar diferentes contextos sociais e econômicos e compreender os impactos da Guerra Fria na sociedade.',
+        habilidades: ['C5 - H28: Análise de fontes de informação e sua influência na sociedade','C5 - H30: Análise das lutas sociais e conquistas de direitos','C5 - H32: Ética, moral, cidadania e democracia','C6 - H39: Papel das instituições sociais na solução de problemas','C6 - H40: Formação e papel das instituições sociais e políticas'],
         preview: {
-          text: 'Análise sociológica',
-          image: null,
-          link: null
+          text: 'Guerra Fria',
+          image: 'imagens/humanas/guerrafria.png',
+          link: 'https://canva.link/65halshv473ulwp'
         }
       }
     ]
