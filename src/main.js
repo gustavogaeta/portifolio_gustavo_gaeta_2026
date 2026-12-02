@@ -174,7 +174,7 @@ const subjectMap = {
   linguagens: { default: 'Linguagens' },
   modelagem: { default: 'Modelagem de Sistemas', trimester: '1', data: 'modelagem' },
   programacao: { default: 'Programação de Aplicativos', trimester: '2', unlockedTrimesters: ['2', '3'], data: 'programacao' },
-  desenvolvimento: { default: 'Desenvolvimento de Sistemas', trimester: '2', unlockedTrimesters: ['2', '3'], data: 'bancoDeDados' },
+  desenvolvimento: { default: 'Desenvolvimento de Sistemas', trimester: '2', unlockedTrimesters: ['2', '3'], data: 'desenvolvimento' },
   iot: { default: 'IoT', trimester: '2', data: 'iot' },
   bancoDeDados: { default: 'Banco de Dados', trimester: '2', data: 'bancoDeDados' },
   implantacao: { default: 'Implantação de Sistemas', trimester: '3', data: 'implantacao' },

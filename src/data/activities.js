@@ -462,6 +462,53 @@ const activitiesData = {
       }
     ]
   },
+  desenvolvimento: {
+    '1': [],
+    '2': [
+      {
+        subject: 'Desafio BP',
+        description: 'Desenvolvimento de Aplicação Web Nesta atividade, foi desenvolvido um sistema web utilizando conhecimentos de programação e desenvolvimento de sistemas. O projeto envolve a criação de uma interface interativa, organização das informações e aplicação de recursos de programação para tornar o sistema funcional e fácil de utilizar. A atividade contribuiu para colocar em prática conceitos de desenvolvimento web, lógica de programação e estruturação de aplicações.',
+        habilidades: ['H1- Reconhecer requisitos de qualidade, integridade, usabilidade e segurança da informação', 'H4- Selecionar Linguagem programação de acordo com os requisitos ', 'H6- Aplicar linguagem de programação por meio de apis, bibliotecas, frameworks na construção de rotinas de software'],
+        preview: {
+          text: 'Desenvolvimento de Aplicação Web',
+          image: 'imagens/modelagem/bp.png',
+          link: 'https://rinhasenai2026-ngji.onrender.com/'
+        }
+      },
+    ],
+    '3': [
+      {
+        subject: 'FinTech Flow - Sistema de Gestão Financeira',
+        description: 'Nesta atividade, desenvolvemos o FinTech Flow, uma aplicação web fullstack para gerenciamento financeiro, permitindo o cadastro de usuários, o controle de receitas e despesas e o acompanhamento do saldo em tempo real. Trabalhamos na construção de uma API REST com Node.js e Express, integração com banco de dados PostgreSQL utilizando Prisma ORM e desenvolvimento da interface com React e Vite. Também implementamos autenticação JWT, criptografia de senhas com bcrypt, validações e exclusão lógica de registros. Aprendi sobre integração entre frontend e backend, segurança de aplicações, gerenciamento de banco de dados e organização de sistemas.',
+        habilidades: [],
+        preview: {
+          text: 'FinTech Flow',
+          image: 'imagens/tecnico/FintechFlow.png',
+          link: 'https://github.com/gustavogaeta/SA-DesenvolvimentoDeSistemas-Backend'
+        }
+      },
+      {
+        subject: 'Hackaton - Entrega 1',
+        description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton1',
+          image: 'imagens/tecnico/entrega1 hackaton.png',
+          link: 'https://www.canva.com/design/DAHaFtHBtdw/PXsa_YTv4riQJ_RO2gn1-g/edit'
+        }
+      },
+      {
+        subject: 'Hackaton - Entrega 2',
+        description: 'Nesta atividade, desenvolvemos uma proposta de programa de televisão sobre tecnologia e inovação voltado aos jovens. Criamos uma apresentação com ideias de conteúdos, como games, celulares, aplicativos e inteligência artificial, além de formas de conseguir patrocínio de empresas. Aprendi sobre inovação, trabalho em equipe e como conectar os interesses dos jovens com oportunidades de tecnologia. ',
+        habilidades: [],
+        preview: {
+          text: 'Hackaton2',
+          image: 'imagens/tecnico/entrega2 hackaton.png',
+          link: 'https://canva.link/3w5irhydxs0igbe'
+        }
+      }
+    ]
+  },
   bancoDeDados: {
     '1': [],
     '2': [
@@ -572,6 +619,16 @@ const activitiesData = {
     '1': [],
     '2': [],
     '3': [
+      {
+        subject: 'EduLanches - Implantação em Produção com Docker',
+        description: 'Nesta atividade, desenvolvemos o EduLanches, um sistema web para gerenciamento de cardápios e pedidos de uma cantina escolar. Trabalhamos na integração entre backend e banco de dados PostgreSQL, criação de APIs e testes automatizados. Também realizamos a configuração de containers com Docker e Docker Compose, preparando a aplicação para implantação em produção. Aprendi sobre containerização, segurança, testes, organização de ambientes e boas práticas de desenvolvimento e implantação de sistemas.',
+        habilidades: [],
+        preview: {
+          text: 'EduLanches',
+          image: 'imagens/tecnico/eduLanches.png',
+          link: 'https://github.com/gustavogaeta/eduLanches-gustavogaeta'
+        }
+      },
       {
         subject: 'Hackaton - Entrega 1',
         description: 'Nesta atividade, trabalhamos em equipe para pensar em soluções para desafios do cotidiano. Realizamos pesquisas, criamos um mapa da empatia e desenvolvemos uma proposta de valor. Nossa ideia foi uma mochila inteligente que avisa os estudantes quando esquecem algum material escolar. Aprendi a importância de entender os problemas das pessoas e criar soluções usando a tecnologia.',
